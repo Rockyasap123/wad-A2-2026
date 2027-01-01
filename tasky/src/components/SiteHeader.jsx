@@ -8,16 +8,16 @@ const Header = () => {
   const navigate = useNavigate();
 
   return (
-    <AppBar position="static" elevation={0} sx={{ bgcolor: "#4f4f4f", mb: '1em'}}>
+    <AppBar position="static" elevation={0} sx={{ bgcolor: "#414073", mb: '1em'}}>
       <Toolbar sx={{ justifyContent: "space-between" }}>
         <Box sx={{ display: "flex", alignItems: "center", gap: 3 }}>
           <Typography
             variant="h5"
             component={Link}
             to="/"
-            sx={{ color: "inherit", textDecoration: "none", fontWeight: "bold" }}
+            sx={{ color: "inherit", textDecoration: "none", fontWeight: "bold", fontFamily: 'Inter' }}
           >
-            Tasky
+            KeepitUp
           </Typography>
 
           <Box component="nav" sx={{ display: "flex", gap: 3 }}>

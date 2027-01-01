@@ -32,7 +32,7 @@ const LoginPage = () => {
     return (
         <Container maxWidth="xs" sx={{ mt: 4, textAlign: "center" }}>
             <Stack spacing={2}>
-                <Typography variant="h4">
+                <Typography variant="h4" sx={{ mb: 2, fontWeight: 'bold', fontFamily: 'Inter' }}>
                     Login page
                 </Typography>
 
@@ -63,7 +63,7 @@ const LoginPage = () => {
                     </Typography>
                 )}
 
-                <Button variant="contained" onClick={login}>
+                <Button variant="contained" onClick={login} sx={{ backgroundColor: '#414073', color: 'white' }}>
                     Log in
                 </Button>
 

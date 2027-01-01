@@ -24,15 +24,16 @@ const App = () => {
               align="center"
               gutterBottom
               sx={{
-                backgroundColor: 'gray',
+                backgroundColor: '#758e4f',
                 textAlign: 'center',
                 color: 'white',
                 padding: '20px',
                 margin: '20px 0 40px 0',
-                borderRadius: '4px'
+                borderRadius: '4px',
+                fontWeight: 'bold', fontFamily: 'Inter'
               }}
             >
-              Tasky
+              KeepitUp
             </Typography>
           </Container>
         <Routes>

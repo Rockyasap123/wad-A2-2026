@@ -84,7 +84,7 @@ const SignUpPage = () => {
           </Typography>
         )}
 
-        <Button variant="contained" onClick={register}>
+        <Button variant="contained" onClick={register} sx={{ backgroundColor: '#414073', color: 'white' }}>
           Register
         </Button>
       </Stack>
