@@ -24,7 +24,7 @@ const Header = () => {
             {context.isAuthenticated ? (
               <>
                 <Button color="inherit" component={Link} to="/tasks">
-                  Tasks
+                  Checklist 
                 </Button>
                 <Button color="inherit" component={Link} to="/profile">
                   Profile

@@ -33,7 +33,7 @@ const Task = (props) => {
 >
   <Card
     sx={{
-      backgroundColor: props.done ? 'lightgrey' : '#2E78AD',
+      backgroundColor: props.done ? 'lightgrey' : '#7C90DB',
       padding: '20px'
     }}
   >
@@ -51,7 +51,7 @@ const Task = (props) => {
       sx: {
         fontWeight: 'bold',
         fontSize: '2.5em',
-        color: '#2E78AD',
+        color: '#7C90DB',
       },
     },
   }}

@@ -1,18 +1,13 @@
-import Box from '@mui/material/Box';
-import TextField from '@mui/material/TextField';
-import Button from '@mui/material/Button';
-import MenuItem from '@mui/material/MenuItem';
-import Divider from '@mui/material/Divider';
-
+import './Form.css';
 
 const AddTaskForm = (props) => {
 
   return (
     <div>
-        <form onSubmit={props.submit}>
+        <form className="note-form" onSubmit={props.submit}>
 
         <label>
-            Task title:
+            What to Note:
             <input type="text" name="title" required onChange={(event) => props.change(event)} />
         </label>
         <br />
@@ -23,7 +18,7 @@ const AddTaskForm = (props) => {
         <br />
         <label>
             Details:
-            <input type="text" name="description" onChange={(event) => props.change(event)} />
+            <textarea name="description" rows={5} onChange={(event) => props.change(event)} />
         </label>
         <br />
         <label>
@@ -33,9 +28,8 @@ const AddTaskForm = (props) => {
                 <option value="Medium">Medium</option>
                 <option value="High">High</option>
             </select>
-            
         </label>
-        
+
         <input type="submit" value="Submit" />
         </form>
     </div>

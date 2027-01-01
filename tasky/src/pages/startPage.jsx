@@ -15,7 +15,7 @@ const StartPage = () => {
     </Typography>
     <Stack direction="row" spacing={2} sx={{ justifyContent: "center" }}>
         <Button variant="contained" component={Link} to="/tasks" sx={{ bgcolor: '#414073' }}>
-            My notes
+            My Checklist
         </Button>
         <Button variant="outlined" component={Link} to="/profile" sx={{ color: '#414073', borderColor: '#414073' }}>
             Profile
