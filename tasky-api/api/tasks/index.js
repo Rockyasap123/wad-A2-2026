@@ -23,7 +23,7 @@ router.post('/', asyncHandler(async (req, res) => {
 router.put('/:id', async (req, res) => {
     if (req.body._id) delete req.body._id;
     const result = await Task.updateOne({
-        _id: req.params.id,
+        _id: req.params.id, 
     }, req.body);
     if (result.matchedCount) {
         res.status(200).json({ code:200, msg: 'Task Updated Successfully' });
@@ -35,7 +35,7 @@ router.put('/:id', async (req, res) => {
 // delete Task
 router.delete('/:id', async (req, res) => {
     const result = await Task.deleteOne({
-        _id: req.params.id,
+        _id: req.params.id, 
     });
     if (result.deletedCount) {
         res.status(204).json();

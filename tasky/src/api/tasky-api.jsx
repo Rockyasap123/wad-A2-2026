@@ -76,3 +76,29 @@ export const signup = async (username, password) => {
     });
     return response.json();
 };
+
+export const getNotes = async () => {
+    const response = await fetch(
+        `http://localhost:8080/api/notes`, {
+            headers: {
+                'Authorization': window.localStorage.getItem('token')
+            }
+        }
+    )
+    return response.json();
+}
+
+export const addNote = async(data) => {
+    const res = await fetch(
+        `http://localhost:8080/api/notes`,
+        {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': window.localStorage.getItem('token')
+            },
+            body: JSON.stringify(data)
+        }
+    )
+        return res.json();
+};
